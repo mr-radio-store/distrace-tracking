@@ -1,0 +1,2 @@
+Under the same directory: 
+python main.py
